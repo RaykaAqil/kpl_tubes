@@ -1,0 +1,14 @@
+D:\CodeMyLife\Csharp\DeLFINA_App\bin\Debug\net10.0\DeLFINA_App.exe
+D:\CodeMyLife\Csharp\DeLFINA_App\bin\Debug\net10.0\DeLFINA_App.deps.json
+D:\CodeMyLife\Csharp\DeLFINA_App\bin\Debug\net10.0\DeLFINA_App.runtimeconfig.json
+D:\CodeMyLife\Csharp\DeLFINA_App\bin\Debug\net10.0\DeLFINA_App.dll
+D:\CodeMyLife\Csharp\DeLFINA_App\bin\Debug\net10.0\DeLFINA_App.pdb
+D:\CodeMyLife\Csharp\DeLFINA_App\obj\Debug\net10.0\DeLFINA_App.GeneratedMSBuildEditorConfig.editorconfig
+D:\CodeMyLife\Csharp\DeLFINA_App\obj\Debug\net10.0\DeLFINA_App.AssemblyInfoInputs.cache
+D:\CodeMyLife\Csharp\DeLFINA_App\obj\Debug\net10.0\DeLFINA_App.AssemblyInfo.cs
+D:\CodeMyLife\Csharp\DeLFINA_App\obj\Debug\net10.0\DeLFINA_App.csproj.CoreCompileInputs.cache
+D:\CodeMyLife\Csharp\DeLFINA_App\obj\Debug\net10.0\DeLFINA_App.dll
+D:\CodeMyLife\Csharp\DeLFINA_App\obj\Debug\net10.0\refint\DeLFINA_App.dll
+D:\CodeMyLife\Csharp\DeLFINA_App\obj\Debug\net10.0\DeLFINA_App.pdb
+D:\CodeMyLife\Csharp\DeLFINA_App\obj\Debug\net10.0\DeLFINA_App.genruntimeconfig.cache
+D:\CodeMyLife\Csharp\DeLFINA_App\obj\Debug\net10.0\ref\DeLFINA_App.dll
